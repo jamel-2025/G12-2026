@@ -1,0 +1,13 @@
+{
+  "version": "1.0.1",
+  "release_date": "2026-12-13",
+  "title": "Mise à jour G12 IFU v1.0.1",
+  "changelog_fr": [
+    "Améliorations et corrections générales de l'application"
+  ],
+  "changelog_ar": [
+    "تحسينات وإصلاحات شاملة للتطبيق"
+  ],
+  "download_url": "https://github.com/jamel-2025/G12-2026/releases/download/v1.0.1/update_v1.0.1.zip",
+  "sha256": "37aa9afd28ecb9a1742c5c81e53b25bc0892feb66bb52fa88bfac10eacfb3052"
+}
