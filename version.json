@@ -1,13 +1,19 @@
 {
-  "version": "1.0.1",
-  "release_date": "2026-12-13",
-  "title": "Mise à jour G12 IFU v1.0.1",
+  "version": "1.0.2",
+  "release_date": "2026-12-23",
+  "title": "Mise à jour G12 IFU v1.0.2",
   "changelog_fr": [
-    "Améliorations et corrections générales de l'application"
+    "Positionnement automatique sur la 1ère ligne à l'ouverture des tableaux",
+    "Agrandissement des polices NIF, NIN et Adresses sur tous les imprimés officiels",
+    "Interface bilingue complète (FR/AR) de la fenêtre de mise à jour",
+    "Améliorations de compatibilité Windows 7"
   ],
   "changelog_ar": [
-    "تحسينات وإصلاحات شاملة للتطبيق"
+    "تحديد السطر الأول تلقائياً عند فتح جميع الجداول",
+    "تكبير خط NIF وNIN والعناوين في كافة المطبوعات الرسمية",
+    "تعريب كامل لعناوين ورسائل نافذة التحديثات حسب لغة الواجهة",
+    "تحسينات التوافق مع نظام Windows 7"
   ],
-  "download_url": "https://github.com/jamel-2025/G12-2026/releases/download/v1.0.1/update_v1.0.1.zip",
-  "sha256": "37aa9afd28ecb9a1742c5c81e53b25bc0892feb66bb52fa88bfac10eacfb3052"
+  "download_url": "https://github.com/jamel-2025/G12-2026/releases/download/v1.0.2/update_v1.0.2.zip",
+  "sha256": "3c300c425966a55180d41972b317a2423ccb64397b3a992ad914e425cd158493"
 }
