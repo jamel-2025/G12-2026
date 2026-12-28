@@ -1,0 +1,21 @@
+{
+  "version": "1.0.3",
+  "release_date": "2026-12-26",
+  "title": "Mise à jour G12 IFU v1.0.3",
+  "changelog_fr": [
+    "Mise à niveau complète du module TAPP-TF (formule officielle DEC2026, seuil d'exonération TFPC LF 2027 configurable, assistant de création en 2 étapes avec champs vierges, impression officielle bilingue FR/AR sur 4 pages)",
+    "Intégration du référentiel géographique en consultation seule (69 wilayas avec popup des 1 708 communes, 14 services de Sétif, compétence territoriale et carte interactive SVG de Sétif avec zoom, recherche AI/AR et impression A4)",
+    "Correction du minimum combiné IFU (30 000 DA sur 5% + 12% ensemble) sur G12 Prévisionnelle et G12 Nouveaux Contribuables",
+    "Améliorations des imprimés officiels (BP, Année, dates de période FR/AR, NIN immédiat, signature, G9) et contrôle obligatoire de l'année",
+    "Modales strictes (verrouillage du clic extérieur), confirmations unifiées et correctifs de compatibilité FR/AR"
+  ],
+  "changelog_ar": [
+    "ترقية شاملة لمنظومة TAPP-TF (معادلة DEC2026 الرسمية، عتبة الإعفاء المؤرخة TFPC لقانون المالية 2027 قابلة للتعديل، إضافة سجل على مرحلتين بحقول فارغة، طباعة رسمية مزدوجة FR/AR من 4 صفحات)",
+    "إدماج المرجع الجغرافي للعرض والمعاينة فقط (69 ولاية مع نافذة عرض جميع البلديات الـ 1708، 14 مصلحة بسطيف، الاختصاص الإقليمي وخارطة سطيف التفاعلية SVG مع التكبير والبحث برقم AI وطباعة A4)",
+    "تصحيح الحد الأدنى المجمع لضريبة IFU (30.000 دج معاً لنسبتي 5% و12%) في G12 التقديرية وG12 المكلفين الجدد",
+    "تحسينات المطبوعات الرسمية (BP، السنة، تواريخ الفترة FR/AR، تحميل NIN مباشرة، التوقيع، G9) والتنبيه الإجباري لحقل السنة",
+    "تفعيل النوافذ المنبثقة الصارمة (منع الإغلاق عند النقر خارجها)، توحيد نوافذ التأكيد وإصلاحات التوافق بين الفرنسية والعربية"
+  ],
+  "download_url": "https://raw.githubusercontent.com/jamel-2025/G12-2026/main/update_v1.0.3.zip",
+  "sha256": "1fb993cb1e619186feb02b8966c42f35e4215ecf66143d07032e11dc2b837506"
+}
