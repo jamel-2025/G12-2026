@@ -1,0 +1,25 @@
+{
+  "version": "1.0.4",
+  "release_date": "2026-12-31",
+  "title": "Mise à jour G12 IFU v1.0.4",
+  "changelog_fr": [
+    "Nouvelle option « Fusion intelligente » pour l'importation WinDev (.FIC) : rapprochement par NIF / N° Article / Nom sans conflit d'ID, réattribution automatique des IDs, fusion trimestrielle des salaires, sauvegarde préalable et rapport de conflits (.txt) téléchargeable",
+    "Nouveau module d'alertes WhatsApp clients (envoi séquentiel sécurisé via WhatsApp Desktop whatsapp:// ou WhatsApp Web, copie de secours, 8 modèles bilingues FR/AR personnalisables, nom du cabinet configurable, filtre Non envoyés 30j et archivage SQLite)",
+    "Indicateur de validation en temps réel du numéro WhatsApp algérien (10 chiffres 05/06/07) dans la fiche contribuable avec raccourci = Tél",
+    "Nettoyage complet des imprimés officiels (suppression de toutes les valeurs de démonstration/substitutions sur G12, G12bis, G8, G9, BP, Date début et Série C N° 25)",
+    "Mise à niveau complète du module TAPP-TF (formule officielle DEC2026, seuil TFPC LF 2027 configurable, assistant 2 étapes vierge, impression FR/AR sur 4 pages)",
+    "Intégration du référentiel géographique en consultation seule (69 wilayas, 1 708 communes, 14 services et carte SVG interactive de Sétif)",
+    "Correctifs : minimum combiné IFU 30 000 DA (5% + 12%), modales strictes, contrôle de l'année obligatoire et compatibilité FR/AR"
+  ],
+  "changelog_ar": [
+    "خيار جديد « الدمج الذكي (Fusion intelligente) » عند استيراد ملفات WinDev (.FIC): مطابقة المكلفين عبر NIF / رقم المادة / الاسم دون تصادم أرقام ID، إعادة ترقيم تلقائية للمكلفين الجدد، دمج أرباع salaires، نسخة احتياطية تلقائية قبل الدمج، وتقرير تعارضات (.txt) قابل للتحميل",
+    "منظومة جديدة لتنبيهات واتساب للزبائن (إرسال متتالي آمن عبر تطبيق واتساب whatsapp:// أو واتساب ويب، نسخ احتياطي للنص، 8 قوالب مزدوجة FR/AR قابلة للتخصيص، اسم المكتب قابل للإدخال، تصفية غير المرسَل لهم 30ي وأرشفة في SQLite)",
+    "مؤشر تحقق فوري لرقم واتساب الجزائري (10 أرقام 05/06/07) داخل بطاقة المكلف مع زر = Tél للنسخ السريع",
+    "تنظيف شامل للمطبوعات الرسمية (حذف جميع القيم التجريبية والتعويضات الوهمية في G12 وG12bis وG8 وG9 وBP وتاريخ بداية النشاط وSérie C N° 25)",
+    "ترقية شاملة لمنظومة TAPP-TF (معادلة DEC2026 الرسمية، عتبة TFPC لقانون المالية 2027 قابلة للتعديل، إضافة على مرحلتين بحقول فارغة، طباعة FR/AR من 4 صفحات)",
+    "إدماج المرجع الجغرافي للعرض والمعاينة فقط (69 ولاية، 1708 بلدية، 14 مصلحة وخارطة سطيف التفاعلية SVG)",
+    "إصلاحات: الحد الأدنى المجمع IFU 30.000 دج (5% + 12%)، النوافذ المنبثقة الصارمة، إلزامية السنة والتوافق بين الفرنسية والعربية"
+  ],
+  "download_url": "https://raw.githubusercontent.com/jamel-2025/G12-2026/main/update_v1.0.4.zip",
+  "sha256": "7dad4fb9f615c228e953cf69aea4a508cac14ac8410080ae34719512d1c8aef1"
+}
